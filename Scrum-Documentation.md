@@ -1,8 +1,9 @@
 # Sprint 1
 >**Period:** 27.10.23 - 9.11.23
 **Velocity:** 13
-**Estimated time:** 3w 6h
-**Time spent:** 3w 4d 5h
+**Estimated time:** 8w 3d 2h
+**Time spent:** 9w 3d 20m
+**Underestimation of time:** 4d 6h 20m
 **Time report:** [Sprint 1](https://youtrack.mni.thm.de/reports/time/136-130)
 
 ## User-Stories
@@ -85,8 +86,9 @@
 # Sprint 2
 >**Period:** 10.11.23 - 23.11.23
 **Velocity:** 26
-**Estimated time:** 4w 1d
-**Time spent:** 4w 3d 30m
+**Estimated time:** 9w 3d 4h
+**Time spent:** 10w 1d 3h 50m
+**Underestimation of time:** 2d 7h 50m
 **Time report:** [Sprint 2](https://youtrack.mni.thm.de/reports/time/136-164)
 
 ## User Stories
@@ -180,6 +182,26 @@
 * ~~Kollisionserkennung~~
 	* (TODO)
 ***
+### *~~Raumschiff Minispiel Setup~~*
+
+>**Estimated time:** 1d 6h
+**Time spent:** 2d 2h 30m
+**Story points:** 8
+**Link:** [Raumschiff Minispiel Setup](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-74/Raumschiff-Minispiel-Setup)
+
+**Tasks:**
+
+* ~~Lebensanzeige implementieren~~
+	* (TODO)
+* ~~Kollisionsabfrage mit Kometen~~
+	* (TODO)
+* ~~GameOver-Funktionalität~~
+	* (TODO)
+* ~~Zurück zum Gebäude Button~~
+	* (TODO)
+* ~~Erneut spielen Button~~
+	* (TODO)
+***
 ### *Erstes Erscheinen des Charakters*
 
 >**Estimated time:** 4d 2h
@@ -223,23 +245,73 @@
 * ~~Textur für die Welt finden~~
 	* We searched for a suitable texture for the world, but couldn't find one that met our requirements. For this reason, we decided to commission the world texture in the next sprint to have it custom-made for us.
 ***
-### *~~Raumschiff Minispiel Setup~~*
+# Sprint 3
+>**Period:** 24.11.23 - 7.12.23
+**Velocity:** 61
+**Estimated time:** 8w 3d 7h
+**Time spent:** 9w 6h 20m
+**Underestimation of time:** 1d 7h 20m
+**Time report:** [Sprint 3](https://youtrack.mni.thm.de/reports/time/136-170)
 
->**Estimated time:** 1d 6h
-**Time spent:** 2d 2h 30m
-**Story points:** 8
-**Link:** [Raumschiff Minispiel Setup](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-74/Raumschiff-Minispiel-Setup)
+## User Stories
+
+### *Feldgrenze Erweiterung*
+
+>**Estimated time:** 1d
+**Time spent:** 7h
+**Story points:** 5
+**Link:** [Feldgrenze Erweiterung](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-76/Feldgrenze-Erweiterung)
 
 **Tasks:**
 
-* ~~Lebensanzeige implementieren~~
-	* (TODO)
-* ~~Kollisionsabfrage mit Kometen~~
-	* (TODO)
-* ~~GameOver-Funktionalität~~
-	* (TODO)
-* ~~Zurück zum Gebäude Button~~
-	* (TODO)
-* ~~Erneut spielen Button~~
-	* (TODO)
+* Karte vergrößern
+	* With a suitable texture now available for the world, the playing field could be expanded.
+	* The map was designed large enough to accommodate all planned building areas on the playing field.
+* Weltgrenze setzen
+	* In line with the expanded map, the world boundary was redefined based on set collisions to demarcate the new playing field.
+	* The boundary was set to be visually apparent for the player.
+***
+### *Hauptgebäude*
+
+>**Estimated time:** 1d 1h
+**Time spent:** 1d 2h 30m
+**Story points:** 13
+**Link:** [Hauptgebäude](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-72/Hauptgebaude)
+
+**Tasks:**
+
+* Collision erstellen
+	* Collisions were created for the main building to prevent the player from walking into it.
+* Interaktion mit dem Hauptgebäude
+	* With the missing texture now available, the interaction with the main building could be completed.
+***
+### *Hauptgebäude Textur*
+
+>**Estimated time:** 3h
+**Time spent:** 1h 30m
+**Story points:** 1
+**Link:** [Hauptgebäude Textur](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-111/Hauptgebaude-Textur)
+
+**Tasks:**
+
+* Textur für Hauptgebäude
+	* A suitable texture for the main building was selected. It is a 2D pixel art rocket.
+***
+### *Raumschiff Minispiel Steuerung*
+
+>**Estimated time:** 1d 6h
+**Time spent:** 2d 4h
+**Story points:** 13
+**Link:** [Raumschiff Minispiel Steuerung](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-67/Raumschiff-Minispiel-Steuerung)
+
+**Tasks:**
+
+* Weltall-Feeling vermitteln
+	* The player gets the sensation of being in space due to an implemented weightlessness effect.
+* Warp Around World
+	* It was ensured that the mini-game has no field boundaries. 
+	* Once the player's spaceship flies out of the playing field, it lands on the opposite side (Warp around world).
+* Geschwindigkeitskontrolle
+	* Speed control was implemented to ensure that the player can only accelerate up to a certain speed. 
+	* The player cannot exceed this speed.
 ***
