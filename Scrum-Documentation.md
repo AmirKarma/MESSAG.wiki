@@ -156,11 +156,13 @@
 * Raumschiff-Steuerungssystem erstellen
 	* Controls were implemented for the spaceship in the first mini-game, allowing it to rotate in all directions and accelerate or decelerate.
 * ~~Weltall-Feeling vermitteln~~
-	* The spaceship's movement was designed to simulate motion in a weightless space, allowing it to maneuver as if in a zero-gravity environment.
+	* The player gets the sensation of being in space due to an implemented weightlessness effect.
 * ~~Warp Around World~~
-	* (TODO)
+	* It was ensured that the mini-game has no field boundaries. 
+	* Once the player's spaceship flies out of the playing field, it lands on the opposite side (Warp around world).
 * ~~Geschwindigkeitskontrolle~~
-	* (TODO)
+	* Speed control was implemented to ensure that the player can only accelerate up to a certain speed. 
+	* The player cannot exceed this speed.
 ***
 ### *~~Raumschiff Minispiel Ablauf~~*
 
@@ -192,15 +194,17 @@
 **Tasks:**
 
 * ~~Lebensanzeige implementieren~~
-	* (TODO)
+	* The life indicator was implemented in the upper-left corner of the window, indicating to the player how many remaining lives they have before the game is over.
 * ~~Kollisionsabfrage mit Kometen~~
-	* (TODO)
+	* The controls were revamped, and a joystick was added to facilitate simplified control of the spaceship.
 * ~~GameOver-Funktionalität~~
-	* (TODO)
+	* The GameOver screen is displayed when the player has no lives left. An implemented life count monitoring ensures that the GameOver screen is shown at the appropriate moment.
 * ~~Zurück zum Gebäude Button~~
-	* (TODO)
+	* A button was added to the mini-game, allowing players to return to the main game. 
+	* Upon pressing the button, existing points are also credited as Mooneten.
 * ~~Erneut spielen Button~~
-	* (TODO)
+	* A "Play Again" button was added, allowing the player to start a new game from the Game Over screen. 
+	* This resets the player's points and lives.
 ***
 ### *Erstes Erscheinen des Charakters*
 
@@ -314,4 +318,109 @@
 * Geschwindigkeitskontrolle
 	* Speed control was implemented to ensure that the player can only accelerate up to a certain speed. 
 	* The player cannot exceed this speed.
+***
+### *~~Raumschiff Minispiel Ablauf~~*
+
+>**Estimated time:** 3d 7h
+**Time spent:** 3d 4h
+**Story points:** 13
+**Link:** [Raumschiff Minispiel Ablauf](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-68/Raumschiff-Minispiel-Ablauf)
+
+**Tasks:**
+
+* Kollisionserkennung
+	* The implemented collision detection responds to collisions between the spaceship and the comets.
+* Lebensverlust bei Kometen-Kollision
+	* Upon collision between the player's spaceship and a comet, one life is deducted from the player.
+***
+### *Raumschiff Minispiel Setup*
+
+>**Estimated time:** 1d 6h
+**Time spent:** 2d 2h 30m
+**Story points:** 8
+**Link:** [Raumschiff Minispiel Setup](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-74/Raumschiff-Minispiel-Setup)
+
+**Tasks:**
+
+* Lebensanzeige implementieren
+	* The life indicator was implemented in the upper-left corner of the window, indicating to the player how many remaining lives they have before the game is over.
+* Kollisionsabfrage mit Kometen
+	* The controls were revamped, and a joystick was added to facilitate simplified control of the spaceship.
+* GameOver-Funktionalität
+	* The GameOver screen is displayed when the player has no lives left. An implemented life count monitoring ensures that the GameOver screen is shown at the appropriate moment.
+* Zurück zum Gebäude Button
+	* A button was added to the mini-game, allowing players to return to the main game. 
+	* Upon pressing the button, existing points are also credited as Mooneten.
+* Erneut spielen Button
+	* A "Play Again" button was added, allowing the player to start a new game from the Game Over screen. 
+	* This resets the player's points and lives.
+***
+### *~~Anzeige von Ressourcen~~*
+
+>**Estimated time:** 2d
+**Time spent:** 1d 6h
+**Story points:** 1
+**Link:** [Anzeige von Ressourcen](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-19/Anzeige-von-Ressourcen)
+
+**Tasks:**
+
+* Balken anpassen
+	* The ProgressBar for the resource display was completed. The Mooneten and Moonstone are now represented in the ResourceBar.
+***
+### *Spielfläche mit begehbaren und nicht-begehbaren Feldern*
+
+>**Estimated time:** 2d 2h
+**Time spent:** 2d 6h 30m
+**Story points:** 5
+**Link:** [Spielfläche mit begehbaren und nicht-begehbaren Feldern](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-37/Spielflache-mit-begehbaren-und-nicht-begehbaren-Feldern)
+
+**Tasks:**
+
+* Textur für die Welt finden
+	* A suitable texture for the world was found. 
+	* The principle is based on a TileMap. 
+	* This allowed us to design the world as we deemed appropriate. 
+	* The world has a texture resembling a lunar surface. Additionally, there are craters on the world representing building areas. 
+	* Furthermore, there is a path leading to the planned shop.
+* Klicken auf nicht begehbare Felder
+	* When a player clicks on a non-traversable field (building field), they move to the field and stop in front of it.
+* Flackern bei Kollision mit nicht-begehbarem Feld
+	* The issue was resolved, although it posed a significant challenge as the player's collisions had to be reworked. This required extensive trial and error until the problem was fixed.
+***
+### *Ressourcen Logik*
+
+>**Estimated time:** 1d 2h
+**Time spent:** 1d 1h
+**Story points:** 8
+**Link:** [Ressourcen Logik](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-113/Ressourcen-Logik)
+
+**Tasks:**
+
+* Functions for addition, subtraction, get and set
+	* Getter and setter procedures were implemented for each resource (Mooneten and Moonstone). 
+	* Additionally, addition and subtraction procedures were implemented for each resource to manage the resources accordingly.
+* Save resource data in file
+	* A file was created to allow the current amount of Mooneten and Moonstone to be saved.
+	* Every time the amount of Mooneten or Moonstone is changed, that respective quantity is saved in the file, ensuring persistence.
+* Save Unix-Timestamp on exit
+	* Once the player closes the game, this moment is recorded in the file.
+	*  The challenge was figuring out whether the application on the phone is closed when pressing the Back button on Android, or if the app is simply left running in the background without closing it.
+* Read resource data file
+	* Upon starting the game, the resources (Mooneten and Moonstone) and the Unix timestamp are loaded from the file.
+***
+### *Ressourcenproduktion Logik*
+
+>**Estimated time:** 1d
+**Time spent:** 1d
+**Story points:** 8
+**Link:** [Ressourcenproduktion Logik](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-112/Ressourcenproduktion-Logik)
+
+**Tasks:**
+
+* Nach erneutem Start Ressourcen hinzufügen
+	* Upon starting the game, the timestamp representing the last time the game was closed is converted to minutes and multiplied by a factor of 10 since the player can earn a maximum of 10 Mooneten per minute. 
+	* A limit of 1000 Mooneten was set, meaning the player cannot earn more than 1000 Mooneten while the game is closed.
+* Timer einbauen während Laufzeit
+	* A timer was implemented, renewing itself every minute. 
+	* This timer, upon timeout, invokes a procedure that credits the player with 10 Mooneten.
 ***
