@@ -16,6 +16,7 @@
 
 * Godot Tutorial 
 	* We researched on the internet about Godot and watched tutorial videos on YouTube.
+   * This is <span style="color:blue">blue</span> text.
 * In Godot eine Anwendung erstellen
 	* The goal was to install Godot and run an application on a mobile phone.
 	* The difficulty lay in connecting Godot with xCode to make it runnable on the iPhone.
