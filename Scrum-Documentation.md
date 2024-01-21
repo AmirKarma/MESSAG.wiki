@@ -174,15 +174,15 @@
 **Tasks:**
 
 * Zerfall von getroffenen Kometen
-	* (TODO)
-* ~~Kometen-Generierung~~
-	* (TODO)
+	* The decay of impacted comets refers to their gradual disintegration or fragmentation over time following a collision.
 * ~~Punkteberechnung~~
-	* (TODO)
-* ~~Lebensverlust bei Kometen-Kollision~~
-	* (TODO)
+	* A point system has been implemented that increments the score upon a comet hit.
+* ~~Kometen-Generierung~~
+	* The comets have been introduced into the playing field in such a way that they appear at random positions on the field. New comets appear at predefined intervals.
 * ~~Kollisionserkennung~~
-	* (TODO)
+	* The implemented collision detection responds to collisions between the spaceship and the comets.
+* ~~Lebensverlust bei Kometen-Kollision~~
+	* Upon collision between the player's spaceship and a comet, one life is deducted from the player.
 ***
 ### *~~Raumschiff Minispiel Setup~~*
 
