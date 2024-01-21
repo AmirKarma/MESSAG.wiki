@@ -424,3 +424,184 @@
 	* A timer was implemented, renewing itself every minute. 
 	* This timer, upon timeout, invokes a procedure that credits the player with 10 Mooneten.
 ***
+# Sprint 4
+>**Period:** 8.12.23 - 21.12.23
+**Velocity:** 68
+**Estimated time:** 9w 1d 2h 30m
+**Time spent:** 9w 2d 4h 15m
+**Underestimation of time:** 1d 1h 45m
+**Time report:** [Sprint 4](https://youtrack.mni.thm.de/reports/time/136-183)
+
+## User Stories
+
+### *Raumschiff Minispiel Ablauf*
+
+>**Estimated time:** 3d 7h
+**Time spent:** 3d 4h
+**Story points:** 13
+**Link:** [Raumschiff Minispiel Ablauf](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-68/Raumschiff-Minispiel-Ablauf)
+
+**Tasks:**
+
+* Punkteberechnung
+	* A point system has been implemented that increments the score upon a comet hit.
+* Kometen-Generierung
+	* The comets have been introduced into the playing field in such a way that they appear at random positions on the field. New comets appear at predefined intervals.
+***
+### *Anzeige von Ressourcen*
+
+>**Estimated time:** 2d
+**Time spent:** 1d 6h
+**Story points:** 1
+**Link:** [Anzeige von Ressourcen](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-19/Anzeige-von-Ressourcen)
+
+**Tasks:**
+
+* Geeignete Textur für Mooneten und Moonstones in Auftrag geben
+	* We commissioned suitable textures for the two resources. A yellow 'M' was chosen for the Moonetes, and a diamond-like texture for the Moonstones.
+***
+### *Pipelines Storage Bug*
+
+>**Estimated time:** 4h
+**Time spent:** 3h 30m
+**Story points:** 5
+**Link:** [Pipelines Storage Bug](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-163/Pipelines-Storage-Bug)
+
+**Tasks:**
+
+* Delete artifacts manually
+	* (TODO)
+* Research
+	* (TODO)
+* Pipeline import new action
+	* (TODO)
+* Delete build artifacts
+	* (TODO)
+***
+### *Minispiel 2 Logik*
+
+>**Estimated time:** 3d
+**Time spent:** 3d 2h 40m
+**Story points:** 13
+**Link:** [Minispiel 2 Logik](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-130/Minispiel-2-Logik)
+
+**Tasks:**
+
+* Charaktersteuerung
+	* The character can move by pressing on the screen, having the option to switch between 4 fixed lanes.
+* Charakterspeed
+	* The character moves continuously forward. 
+	* Additionally, the character speeds up over time to increase the difficulty of the game.
+* Objekt spawner
+	* Comets appear randomly on one of the 4 lanes at the top of the screen.
+***
+### *Minispiel 2 Aussehen*
+
+>**Estimated time:** 4h
+**Time spent:** 1h 30m
+**Story points:** 2
+**Link:** [Minispiel 2 Aussehen](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-131/Minispiel-2-Aussehen)
+
+**Tasks:**
+
+* Hintergrund auswählen
+	* The background of the mini-game represents outer space. It consists of a dark background with small colorful stars. 
+	* The objects moving toward the player are comets.
+* Figur auswählen
+	* The rocket from the main game was used as a suitable texture for the player.
+***
+### *Minispiel 2 Pause-Menü*
+
+>**Estimated time:** 4h
+**Time spent:** 4h
+**Story points:** 8
+**Link:** [Minispiel 2 Pause-Menü](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-172/Minigame-2-Pause-Menu)
+
+**Tasks:**
+
+* Pause-Menü
+	* A pause menu was implemented. An icon appears in the upper right corner of the screen, allowing the player to pause the mini-game through interaction. 
+	* The player now has the option to resume the game or exit the mini-game and return to the main game. 
+	* If the player chooses to resume the game, a countdown is initiated, counting down from 3 before the mini-game is definitively resumed.
+***
+### *Minispiel 2 Gameover-Screen*
+
+>**Estimated time:** 6h
+**Time spent:** 5h 45m
+**Story points:** 5
+**Link:** [Minispiel 2 Gameover-Screen](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-136/Minigame-2-Gameover-Screen)
+
+**Tasks:**
+
+* Retry-Button
+	* Once the player has lost, they have the option to play another round through the Retry button. 
+	* This resets the score and speed.
+* Score und Highscore Logik
+	* In the Game Over screen, the current score and the high score are displayed. 
+	* If the score is greater than the high score, the new high score is set and displayed.
+* Exit-Button
+	* The player has the option to exit the mini-game and return to the main game through an Exit button.
+***
+### *Inventar Logik*
+
+>**Estimated time:** 4d
+**Time spent:** 4d 5h
+**Story points:** 13
+**Link:** [Inventar Logik](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-141/Inventar-Logik)
+
+**Tasks:**
+
+* Menü öffnen mit 4 verschiedenen Gebäuden zur Auswahl
+	* A window was implemented, displaying 4 different buildings for selection (Mooneten Generator, Moonstone Generator, Mooneten Storage, Moonstone Storage).
+* Interaktion mit Feld möglich
+	* The 14 craters scattered on the map can now be clicked. 
+	* Each field has been assigned a unique ID for identification purposes.
+* Auswahl von Gebäuden
+	* The buildings in the inventory can be selected and logically placed on the field. This reduces the quantity of that building type by one.
+* Anzeige von Anzahl der verfügbaren Gebäude
+	* For each building type, a quantity of that particular building was implemented. It indicates how many buildings of each type the player owns and can place.
+* Unterscheidung der Gebäude möglich
+	* Each building type has been assigned a fixed ID, providing the ability to distinguish which building type is on the field.
+***
+### *Optionbar für Hauptgebäude*
+
+>**Estimated time:** 2d 1h 30m
+**Time spent:** 2d 4h 10m
+**Story points:** 8
+**Link:** [Optionbar für Hauptgebäude](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-143/Optionbar-fur-Hauptgebaude)
+
+**Tasks:**
+
+* Setup overview
+	* (TODO)
+* Resource field (view)
+	* (TODO)
+* Show picture of building
+	* (TODO)
+* Play button
+	* (TODO)
+* Show the name and level of building (view)
+	* (TODO)
+* Close button
+	* (TODO)
+***
+### *StartMenu*
+
+>**Estimated time:** 1d 4h
+**Time spent:** 1d 4h 20m
+**Story points:** 4
+**Link:** [StartMenu](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-168/StartMenu)
+
+**Tasks:**
+
+* Oberflächen Design
+	* A start menu has been designed. In the upper left corner is the title of the game "MESSAG". 
+	* The background chosen is a lunar surface with a rover in the center. 
+	* There are also 3 buttons on the right side (Continue, New Game, and Legal Notice).
+* Impressum Szene designen
+	* The Legal Notice scene displays the title of the game, as well as the names of the 5 developers of the game.
+* Logik von StartMenü
+	* Pressing the Continue button continues the game from the current state. 
+	* If the player presses the New Game button, a new game state is created, and the game starts. 
+	* The Legal Notice button switches to the Impressum scene.
+***
