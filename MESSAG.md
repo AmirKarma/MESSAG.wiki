@@ -10,7 +10,7 @@ MESSAG offers a unique gaming experience where you master the challenges of weig
 
 ## Explore the Wiki
 
-On this GitHub wiki page, you'll find comprehensive information about MESSAG. Choose one of the topics on the side, particularly in the documentation, to learn more about the game's development process. Here, you'll discover everything you need to know to become a part of this space mission.
+On this GitHub wiki page, you'll find comprehensive information about MESSAG. Choose one of the topics on the side, particularly in the documentation, to learn more about the game's development process. Be sure to check out our [README](https://github.com/AmirKarma/MESSAG#readme) for additional details and instructions.
 
 ## Contribute
 
