@@ -605,3 +605,271 @@
 	* If the player presses the New Game button, a new game state is created, and the game starts. 
 	* The Legal Notice button switches to the Impressum scene.
 ***
+# Sprint 5
+>**Period:** 22.12.23 - 18.01.24
+**Velocity:** 108
+**Estimated time:** 10w 3d 6h 30m
+**Time spent:** 11w 2d 3h 25m
+**Underestimation of time:** 4d 2h 10m
+**Time report:** [Sprint 5](https://youtrack.mni.thm.de/reports/time/136-190)
+
+## User Stories
+
+### *Shop Interface*
+
+>**Estimated time:** 7h
+**Time spent:** 5h 10m
+**Story points:** 2
+**Link:** [Shop Interface](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-7/Shop-Interface)
+
+**Tasks:**
+
+* Close button
+	* (TODO)
+* Resource display
+	* (TODO)
+* Setup interface
+	* (TODO)
+* Shop label
+	* (TODO)
+***
+### *Shop - Building Cards*
+
+>**Estimated time:** 1d
+**Time spent:** 2h 20m
+**Story points:** 8
+**Link:** [Shop - Building Cards](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-36/Shop-Building-Cards)
+
+**Tasks:**
+
+* Setup interface
+	* (TODO)
+* Building Name label
+	* (TODO)
+* Building Image
+	* (TODO)
+* Buy Button
+	* (TODO)
+***
+### *StartMenu*
+
+>**Estimated time:** 1d 4h
+**Time spent:** 1d 4h 20m
+**Story points:** 4
+**Link:** [StartMenu](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-168/StartMenu)
+
+**Tasks:**
+
+* Confirm on new game
+	* (TODO)
+***
+### *Display of Buildings*
+
+>**Estimated time:** 2d 5h
+**Time spent:** 2d 2h
+**Story points:** 13
+**Link:** [Display of Buildings](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-174/Display-of-Buildings)
+
+**Tasks:**
+
+* Display of buildings logic
+	* (TODO)
+* Create building scenes and place them in the world
+	* (TODO)
+***
+### *Upgrade buildings*
+
+>**Estimated time:** 1d 4h
+**Time spent:** 1d 3h 40m
+**Story points:** 13
+**Link:** [Upgrade buildings](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-178/Upgrade-buildings)
+
+**Tasks:**
+
+* Hauptgebäude cancel-Button Textur finden und implementieren
+	* (TODO)
+* Add Upgrade Storage Size
+	* (TODO)
+* Upgrade main building
+	* (TODO)
+* Check needed Resource for upgrade
+	* (TODO)
+***
+### *Map*
+
+>**Estimated time:** 1d
+**Time spent:** 1d 2h
+**Story points:** 5
+**Link:** [Map](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-179/Map)
+
+**Tasks:**
+
+* Texture minimap button
+	* (TODO)
+* Minimap
+	* (TODO)
+* Show Resourcebar bug
+	* (TODO)
+***
+### *Integrate Optionmenu for New Buildings*
+
+>**Estimated time:** 1d
+**Time spent:** 1d 7h
+**Story points:** 5
+**Link:** [Integrate Optionmenu for New Buildings](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-191/Integrate-Optionmenu-for-New-Buildings)
+
+**Tasks:**
+
+* Create a dynamic optionbar for all buildings
+	* (TODO)
+* Connect the buildings with their optionbars via code
+	* (TODO)
+***
+### *Automatic Resource Storage in Generators with Capacity Limit*
+
+>**Estimated time:** 2d 1h
+**Time spent:** 2d
+**Story points:** 13
+**Link:** [Automatic Resource Storage in Generators with Capacity Limit](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-201/Automatic-Resource-Storage-in-Generators-with-Capacity-Limit)
+
+**Tasks:**
+
+* Display resource production in building
+	* (TODO)
+* Production during runtime
+	* (TODO)
+* Capacity limit
+	* (TODO)
+* Offline production with limit
+	* (TODO)
+***
+### *Shop Logic*
+
+>**Estimated time:** 1d 2h
+**Time spent:** 1d 6h 30m
+**Story points:** 13
+**Link:** [Shop Logic](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-206/Shop-Logic)
+
+**Tasks:**
+
+* Shop logic
+	* (TODO)
+***
+### *Inventory*
+
+>**Estimated time:** 1d 3h 30m
+**Time spent:** 2d 30m
+**Story points:** 13
+**Link:** [Inventory](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-208/Inventory)
+
+**Tasks:**
+
+* Logic
+	* (TODO)
+* Design
+	* (TODO)
+* Take buildings back into inventory
+	* (TODO)
+* Texture for remove button in optionbar
+	* (TODO)
+***
+### *~~Documentation~~*
+
+>**Estimated time:** 1w
+**Time spent:** 4d 2h 45m
+**Story points:** 13
+**Link:** [Documentation](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-213/Documentation)
+
+**Tasks:**
+
+* Technical documentation
+	* (TODO)
+* Contribution guide
+	* (TODO)
+* User documentation
+	* (TODO)
+* Code documentation
+	* (TODO)
+* Scrum documentation
+	* (TODO)
+***
+### *Optimize Spaceship Controls for Enhanced Player Experience*
+
+>**Estimated time:** 6h
+**Time spent:** 6h
+**Story points:** 1
+**Link:** [Optimize Spaceship Controls for Enhanced Player Experience](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-219/Optimizing-Spaceship-Controls-for-Enhanced-Player-Experience)
+
+**Tasks:**
+
+* Customize graphics
+	* (TODO)
+* Optimize Spaceship Controls for the first Mini-Game
+	* (TODO)
+***
+### *Resource and Generator Management*
+
+>**Estimated time:** 1d 4h
+**Time spent:** 1d 6h
+**Story points:** 8
+**Link:** [Resource and Generator Management](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-221/Resource-and-Generator-Management)
+
+**Tasks:**
+
+* Distribute Resources Across Storage Buildings
+	* (TODO)
+* Collect resources from generators
+	* (TODO)
+* Max resources should depend on storage building capacity
+	* (TODO)
+***
+### *Update Graphics*
+
+>**Estimated time:** 5h
+**Time spent:** 6h 30m
+**Story points:** 3
+**Link:** [Update Graphics](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-229/Update-Graphics)
+
+**Tasks:**
+
+* Can't open some Scenes
+	* (TODO)
+* Connect new Images
+	* (TODO)
+***
+### *Project Cleanup*
+
+>**Estimated time:** 3d 1h
+**Time spent:** 4d 7h 20m
+**Story points:** 5
+**Link:** [Project Cleanup](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-232/Project-Cleanup)
+
+**Tasks:**
+
+* Code clean up
+	* (TODO)
+* General BugFixes
+	* (TODO)
+* Player Movement Bug
+	* (TODO)
+* GeneralFixes
+	* (TODO)
+* Minigame Code Cleanup
+	* (TODO)
+***
+### *Quality Check - PipeLine*
+
+>**Estimated time:** 1d
+**Time spent:** 1d 2h
+**Story points:** 2
+**Link:** [Quality Check - PipeLine](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G3-238/Quality-Check-PipeLine)
+
+**Tasks:**
+
+* GDLint + GDFormat
+	* (TODO)
+* Testing Sonarcloud
+	* (TODO)
+* Python Script for DataType
+	* (TODO)
+***
