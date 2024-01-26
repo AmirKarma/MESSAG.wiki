@@ -22,7 +22,9 @@
 	* The goal was to install Godot and run an application on a mobile phone.
 	* The difficulty lay in connecting Godot with xCode to make it runnable on the iPhone.
 * Github branches research
-	* (TODO)
+	* Conduct a thorough examination of the existing branches in the GitHub repository, including their names, purposes, and any associated issues or pull requests.
+	* Designate specific GitHub users as required reviewers for the feature branch, ensuring that their approval is necessary for the merge to proceed.
+	* Simulate the merging process into the feature branch and verify that the system enforces the approval requirement, preventing merges without the necessary approval.
 * GitHub/GitKraken anlegen
 	* Initially, we had to decide whether to use GitHub or GitKraken.
 	* The challenge at this point was that Godot could not connect directly to GitHub. Therefore, we decided to use GitKraken.
@@ -103,9 +105,9 @@
 **Tasks:**
 
 * Adjust IOS Export
-	* (TODO)
+	* Revise the iOS export process to ensure the correct export of the project for iOS devices and incorporate these adjustments into the pipeline.
 * Pipelines anlegen
-	* (TODO)
+	* Create the necessary pipelines for both Android and iOS to establish automated export processes, ensuring the project is exported correctly without manual intervention.
 ***
 ### *~~Feldgrenze erweitern~~*
 
@@ -470,13 +472,13 @@
 **Tasks:**
 
 * Delete artifacts manually
-	* (TODO)
+	* Manually delete unnecessary artifacts to free up storage space and resolve the current storage issue.
 * Research
-	* (TODO)
+	* Investigate the root cause of the artifacts storage full issue to implement a more permanent and preventive solution.
 * Pipeline import new action
-	* (TODO)
+	* Integrate a new pipeline action to import artifacts more efficiently, optimizing storage usage and preventing unnecessary accumulation.
 * Delete build artifacts
-	* (TODO)
+	* Implement a task to automatically or systematically delete build artifacts after a certain period or when they are no longer needed, ensuring ongoing storage optimization.
 ***
 ### *Minispiel 2 Logik*
 
@@ -573,17 +575,17 @@
 **Tasks:**
 
 * Setup overview
-	* (TODO)
+	* Configure the initial setup of the option bar to ensure a cohesive and functional interface.
 * Resource field (view)
-	* (TODO)
+	* Design and implement the resource field area to display the current capacities of Mooneten and Moonstones.
 * Show picture of building
-	* (TODO)
+	* Implement the display of the building's image within the option bar for visual identification.
 * Play button
-	* (TODO)
+	* Integrate a "Play" button within the option bar to initiate the associated minigame upon user interaction.
 * Show the name and level of building (view)
-	* (TODO)
+	* Display the name and current level of the building at the top of the option bar.
 * Close button
-	* (TODO)
+	* Implement a "Close" button at the top right of the option bar to enable users to close the window.
 ***
 ### *~~StartMenu~~*
 
