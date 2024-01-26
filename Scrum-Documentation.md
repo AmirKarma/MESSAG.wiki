@@ -625,13 +625,13 @@
 **Tasks:**
 
 * Close button
-	* (TODO)
+	* Integrate a close button within the shop interface to provide users with a convenient and intuitive option to exit the shopping view, thereby enhancing overall user experience and navigation.
 * Resource display
-	* (TODO)
+	* Implement a resource display feature in the shop interface to provide users with real-time visibility into available resources, facilitating informed decision-making during the shopping process.
 * Setup interface
-	* (TODO)
+	* Design and implement a setup interface for the shop.
 * Shop label
-	* (TODO)
+	* Introduce a prominent and descriptive label within the shop interface to clearly communicate the purpose and content of the displayed items, ensuring a more user-friendly and informative shopping environment.
 ***
 ### *Shop - Building Cards*
 
@@ -643,13 +643,13 @@
 **Tasks:**
 
 * Setup interface
-	* (TODO)
+	* Create a setup interface for building cards within the shop.
 * Building Name label
-	* (TODO)
+	* Incorporate a clear and descriptive label for building names within the shop interface to enhance user understanding and streamline the selection process when browsing through available structures.
 * Building Image
-	* (TODO)
+	* Include visual representations of buildings by adding building images in the shop interface, providing users with a more intuitive and visually informative experience when selecting structures.
 * Buy Button
-	* (TODO)
+	* Integrate a conspicuous "Buy" button in the shop interface, facilitating a straightforward and user-friendly process for customers to purchase selected items or services.
 ***
 ### *StartMenu*
 
@@ -661,7 +661,7 @@
 **Tasks:**
 
 * Confirm on new game
-	* (TODO)
+	* Implement a confirmation prompt within the Start Menu to confirm user intent when clicking on "New Game," enhancing user experience by preventing accidental initiation of a new game session.
 ***
 ### *Display of Buildings*
 
@@ -673,9 +673,9 @@
 **Tasks:**
 
 * Display of buildings logic
-	* (TODO)
+	* Implement the "Display of Buildings" logic to enable players to click on available buildings in their inventory, automatically placing the selected building on a predefined, non-walkable circle, and ensuring it is visually displayed for the player's interaction and observation.
 * Create building scenes and place them in the world
-	* (TODO)
+	* Develop building scenes and integrate them into the game world, ensuring seamless placement within the environment for players to interact with and enhance the overall gaming experience.
 ***
 ### *Upgrade buildings*
 
@@ -687,13 +687,13 @@
 **Tasks:**
 
 * Hauptgebäude cancel-Button Textur finden und implementieren
-	* (TODO)
+	* Find and implement the texture for the cancel button in the main building upgrade interface.
 * Add Upgrade Storage Size
-	* (TODO)
+	* Implement an upgrade mechanism that increments the storage size of the building upon upgrading, enhancing the overall capacity and functionality of the upgraded structure.
 * Upgrade main building
-	* (TODO)
+	* Upgrade the main building (rocket) to increase its capacity for both mooneten and moonstones, providing players with expanded storage capabilities and enhancing resource management in the game.
 * Check needed Resource for upgrade
-	* (TODO)
+	* Implement a system to check and display the required resources for upgrading the main building (rocket), providing players with clear information on the necessary resources before proceeding with the upgrade.
 ***
 ### *Map*
 
@@ -705,11 +705,11 @@
 **Tasks:**
 
 * Texture minimap button
-	* (TODO)
+	* Design and implement the texture for the minimap button, ensuring a visually appealing and intuitive icon for users to access the minimap feature.
 * Minimap
-	* (TODO)
+	* Implement the minimap logic to accurately display the game environment and player position, focusing on essential elements for navigation without cluttering the view with unnecessary points of interest.
 * Show Resourcebar bug
-	* (TODO)
+	* Resolve the bug where the resource bar remains visible when clicking on the minimap, ensuring that the resource bar behaves appropriately and does not persist when interacting with the minimap.
 ***
 ### *Integrate Optionmenu for New Buildings*
 
@@ -721,9 +721,9 @@
 **Tasks:**
 
 * Create a dynamic optionbar for all buildings
-	* (TODO)
+	* Create a dynamic option bar that accommodates all buildings.
 * Connect the buildings with their optionbars via code
-	* (TODO)
+	* Establish a code-based connection between the buildings and their respective option bars to enable seamless integration and interaction within the game interface.
 ***
 ### *Automatic Resource Storage in Generators with Capacity Limit*
 
@@ -735,13 +735,13 @@
 **Tasks:**
 
 * Display resource production in building
-	* (TODO)
+	* Develop a feature to visibly showcase the ongoing resource production within the generator building, providing players with information on the generated resources.
 * Production during runtime
-	* (TODO)
+	* Implement a mechanism to ensure that resource production occurs dynamically during gameplay, reflecting the progression of in-game activities.
 * Capacity limit
-	* (TODO)
+	* Integrate a capacity limit for automatic resource storage within generators, preventing any potential overflow and establishing a structured resource management system for a more immersive and balanced gaming experience.
 * Offline production with limit
-	* (TODO)
+	* Implement an offline production feature for generators with a maximum capacity limit of 1000, allowing players to accumulate resources during periods of inactivity up to the specified limit.
 ***
 ### *Shop Logic*
 
@@ -753,7 +753,7 @@
 **Tasks:**
 
 * Shop logic
-	* (TODO)
+	* Implement shop logic to move purchased buildings to the user's inventory, deactivate and gray-out the "Buy" button when resources are insufficient, perform resource checks, visually indicate unavailability after a failed purchase, and display available resources.
 ***
 ### *Inventory*
 
@@ -765,13 +765,13 @@
 **Tasks:**
 
 * Logic
-	* (TODO)
+	* Develop the backend logic for the inventory system, incorporating functionality that allows for efficient storage and retrieval of building data, ensuring a seamless and responsive user experience.
 * Design
-	* (TODO)
+	* Create a visually appealing and user-friendly inventory interface, drawing inspiration from the shop's design to maintain consistency across the user interface, fostering a cohesive and intuitive gameplay environment.
 * Take buildings back into inventory
-	* (TODO)
+	* Implement the necessary code to enable users to take buildings back into their inventory, establishing a dynamic system that supports the fluid movement of structures between the inventory and the game field.
 * Texture for remove button in optionbar
-	* (TODO)
+	* Design an aesthetically pleasing texture for the remove button within the inventory's option bar, ensuring it aligns with the overall visual theme, providing users with a clear and engaging element for interacting with the inventory items.
 ***
 ### *~~Documentation~~*
 
@@ -783,15 +783,15 @@
 **Tasks:**
 
 * Technical documentation
-	* (TODO)
+	* Create comprehensive technical documentation that includes information on the technologies, programming languages, frameworks/libraries, data storage, and any other technical aspects crucial to the app's development and maintenance.
 * Contribution guide
-	* (TODO)
+	* Develop a contribution guide that outlines startup instructions, pull request requirements, branch explanations, details on versions and release management, and information about any code analysis tools or CI pipelines utilized in the project.
 * User documentation
-	* (TODO)
+	* Generate user documentation with a step-by-step guide, ensuring clear and understandable instructions for each feature from the user's perspective, enhancing the overall user experience and understanding of the application.
 * Code documentation
-	* (TODO)
+	* Implement thorough code documentation to provide insights into the codebase, including comments, inline documentation, and any necessary explanations that enhance code readability and maintainability.
 * Scrum documentation
-	* (TODO)
+	* Establish Scrum documentation that includes traceability, detailed implementation descriptions, and records of technical issues encountered during the implementation of user stories/tasks, ensuring a transparent and well-documented development process.
 ***
 ### *Optimize Spaceship Controls for Enhanced Player Experience*
 
@@ -803,9 +803,9 @@
 **Tasks:**
 
 * Customize graphics
-	* (TODO)
+	* Enhance the visual elements associated with the spaceship controls in the first mini-game to align with the overall design aesthetics and create a more engaging and immersive gaming environment.
 * Optimize Spaceship Controls for the first Mini-Game
-	* (TODO)
+	* Modify the existing spaceship controls to incorporate an enhanced joystick mechanism, focusing on improving responsiveness and precision for smoother navigation during the first mini-game.
 ***
 ### *Resource and Generator Management*
 
@@ -817,11 +817,11 @@
 **Tasks:**
 
 * Distribute Resources Across Storage Buildings
-	* (TODO)
+	* Develop a mechanism that automatically distributes Mooneten and Moonstones across all connected storage buildings, ensuring an even spread of resources. When one storage building reaches its capacity, the system should intelligently redirect resources to the next available building.
 * Collect resources from generators
-	* (TODO)
+	* Implement functionality allowing users to collect resources generated by specific generators, ensuring a seamless process that contributes to resource accumulation and utilization.
 * Max resources should depend on storage building capacity
-	* (TODO)
+	* Implement logic that dynamically adjusts the maximum allowable resources based on the capacity of the associated storage buildings, preventing resource overflow and maintaining a realistic and balanced resource management system.
 ***
 ### *Update Graphics*
 
@@ -833,9 +833,9 @@
 **Tasks:**
 
 * Can't open some Scenes
-	* (TODO)
+	* Address and resolve the bug that prevents the opening of certain scenes, ensuring smooth navigation and gameplay without any hindrances.
 * Connect new Images
-	* (TODO)
+	* Integrate updated graphics for buildings and resources, replacing placeholder visuals to provide users with a more visually appealing and immersive gaming environment.
 ***
 ### *Project Cleanup*
 
@@ -847,15 +847,15 @@
 **Tasks:**
 
 * Code clean up
-	* (TODO)
+	* Conduct a comprehensive clean-up of the codebase to remove redundancies, improve code organization, and enhance overall maintainability.
 * General BugFixes
-	* (TODO)
+	* Identify and rectify any general bugs present in the application, ensuring a smoother and more reliable user experience.
 * Player Movement Bug
-	* (TODO)
+	* Specifically address and resolve any issues related to player movement, ensuring fluid and responsive control within the game.
 * GeneralFixes
-	* (TODO)
+	* Implement fixes for miscellaneous issues that may impact the application's performance or user interaction.
 * Minigame Code Cleanup
-	* (TODO)
+	* Perform a targeted clean-up of code related to the minigames, focusing on improving code structure and eliminating potential sources of bugs.
 ***
 ### *Quality Check - PipeLine*
 
@@ -867,9 +867,9 @@
 **Tasks:**
 
 * GDLint + GDFormat
-	* (TODO)
+	* Implement GDLint and GDFormat tools to perform static analysis and formatting on the codebase, enforcing consistent coding standards and improving overall code quality.
 * Testing Sonarcloud
-	* (TODO)
+	* Integrate Sonarcloud testing to conduct static code analysis, identify code smells, bugs, and security vulnerabilities, and ensure compliance with best coding practices.
 * Python Script for DataType
-	* (TODO)
+	* Develop a Python script for data type validation, enhancing data integrity and preventing potential runtime errors through comprehensive checking of data types within the codebase.
 ***
