@@ -1,23 +1,23 @@
 Hier ist die überarbeitete Version:
 
-## Eingesetzte Technologien:
+## Eingesetzte Technologien
    - *Game Engine:* Godot
    - *Programmiersprache:* GDScript (Hinweis: Godot unterstützt auch andere Sprachen wie C# und VisualScript, aber in diesem Fall wurde GDScript verwendet.)
 
-## Benutzte Programmiersprachen:
+## Benutzte Programmiersprachen
    - Die Hauptprogrammiersprache ist GDScript.
 
-## Datenmanagement:
+## Datenmanagement
    - *Lokale Speicherung:* Die App speichert Daten im standardmäßigen App-Verzeichnis auf iOS und Android.
 
      - *iOS:*/var/mobile/Containers/Data/Application/MESSAG/Documents
      - *Android:* /data/data/MESSAG
 
-## Architektur und Designentscheidungen:
+## Architektur und Designentscheidungen
 
 Das Architekturmuster dieses Projekts basiert auf dem Entity-Component-System (ECS), das Godot häufig für die Strukturierung von Spielen verwendet. Das ECS ermöglicht eine klare und modulare Organisation von Entitäten, Komponenten und Systemen.
 
-### Grundprinzipien des ECS in Godot:
+### Grundprinzipien des ECS in Godot
 
 1. **Entitäten:**
    - Jedes spielbare Objekt im Spiel wird durch eine Entität repräsentiert. Entitäten sind Container, die verschiedene Komponenten enthalten können.
@@ -28,7 +28,7 @@ Das Architekturmuster dieses Projekts basiert auf dem Entity-Component-System (E
 3. **Systeme:**
    - Systeme sind Verhaltensmodule, die auf Entitäten mit bestimmten Komponenten wirken. Sie steuern die Aktualisierung und Interaktionen von Entitäten im Spiel.
 
-### Strukturierung von Entitäten, Komponenten und Systemen:
+### Strukturierung von Entitäten, Komponenten und Systemen
 
 - **Entitäten:**
   - Jede Entität, wie der Spieler, ein Raumschiff oder ein Shop, hat ein eigenes Skript, das die spezifische Logik und Interaktionen für diese Entität enthält.
@@ -39,7 +39,7 @@ Das Architekturmuster dieses Projekts basiert auf dem Entity-Component-System (E
 - **Systeme:**
   - Systeme sind als separate Skripte oder Klassen implementiert. Jedes System agiert auf Entitäten mit bestimmten Komponenten. Zum Beispiel steuert das `PlayerMovementSystem` die Bewegung von Entitäten, die die `PlayerInput`- und `CharacterController`-Komponenten haben.
 
-### Vorteile der ECS-Architektur:
+### Vorteile der ECS-Architektur
 
 - **Flexibilität:**
   - Entitäten können dynamisch mit verschiedenen Komponenten zusammengestellt werden, was die Flexibilität bei der Erstellung neuer Objekte im Spiel erhöht.
@@ -54,7 +54,7 @@ Die ECS-Architektur ermöglicht eine effiziente und skalierbare Entwicklung im K
 
 
 
-## Build- und Deployment-Prozesse:
+## Build- und Deployment-Prozesse
    - *Continuous Integration (CI):*
       - In unserer CI-Pipeline setzen wir auf GitHub Actions. Bei jedem Pull Request wird automatisch eine CI-Pipeline ausgelöst.
     Die CI-Pipeline umfasst Schritte zur Code-Kompilierung.
@@ -65,7 +65,7 @@ Die ECS-Architektur ermöglicht eine effiziente und skalierbare Entwicklung im K
     Für die Bereitstellung auf iOS sind spezifische Schritte erforderlich, einschließlich des Signierens der App für die Veröffentlichung.
     Die generierten Artefakte werden in einem bestimmten Verzeichnis abgelegt, das für Entwickler zugänglich ist.
 
-## Sicherheitsaspekte:
+## Sicherheitsaspekte
    - *Zugriffskontrolle und Datensicherheit:*
      - Da die App lokal arbeitet und keine dauerhafte Internetverbindung erfordert, liegt die Zugriffskontrolle und Datensicherheit hauptsächlich in der Verantwortung des Endnutzers und des Geräts.
      - Es ist wichtig, sicherzustellen, dass die lokal gespeicherten Daten, insbesondere sensible Benutzerinformationen, angemessen verschlüsselt sind, um unberechtigten Zugriff zu verhindern.
@@ -81,5 +81,5 @@ Die ECS-Architektur ermöglicht eine effiziente und skalierbare Entwicklung im K
    - *Bekannte Sicherheitsprobleme:*
      - Aktuell sind keine bekannten Sicherheitsprobleme vorhanden. Beachte jedoch, dass die lokale Sicherheit direkt von den Sicherheitsfunktionen des Betriebssystems und den Berechtigungen abhängt.
 
-## Externe APIs oder Dienste:
+## Externe APIs oder Dienste
    - Wir haben keine externen APIs oder Dienste verwendet.
