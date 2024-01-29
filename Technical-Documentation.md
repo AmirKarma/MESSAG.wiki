@@ -1,85 +1,81 @@
-Hier ist die überarbeitete Version:
-
-## Eingesetzte Technologien
+## Used Technologies
    - *Game Engine:* Godot
-   - *Programmiersprache:* GDScript (Hinweis: Godot unterstützt auch andere Sprachen wie C# und VisualScript, aber in diesem Fall wurde GDScript verwendet.)
+   - *Programming Language:* GDScript (Note: Godot also supports other languages like C# and VisualScript, but in this case, GDScript was used.)
 
-## Benutzte Programmiersprachen
-   - Die Hauptprogrammiersprache ist GDScript.
+## Programming Languages Used
+   - The main programming language is GDScript.
 
-## Datenmanagement
-   - *Lokale Speicherung:* Die App speichert Daten im standardmäßigen App-Verzeichnis auf iOS und Android.
+## Data Management
+   - *Local Storage:* The app stores data in the default app directory on iOS and Android.
 
      - *iOS:*/var/mobile/Containers/Data/Application/MESSAG/Documents
      - *Android:* /data/data/MESSAG
 
-## Architektur und Designentscheidungen
+## Architecture and Design Decisions
 
-Das Architekturmuster dieses Projekts basiert auf dem Entity-Component-System (ECS), das Godot häufig für die Strukturierung von Spielen verwendet. Das ECS ermöglicht eine klare und modulare Organisation von Entitäten, Komponenten und Systemen.
+The architectural pattern of this project is based on the Entity-Component-System (ECS), which Godot frequently uses for structuring games. ECS allows for a clear and modular organization of entities, components, and systems.
 
-### Grundprinzipien des ECS in Godot
+### Basic Principles of ECS in Godot
 
-1. **Entitäten:**
-   - Jedes spielbare Objekt im Spiel wird durch eine Entität repräsentiert. Entitäten sind Container, die verschiedene Komponenten enthalten können.
+1. **Entities:**
+   - Each playable object in the game is represented by an entity. Entities are containers that can hold various components.
 
-2. **Komponenten:**
-   - Komponenten sind eigenständige Module, die bestimmte Funktionalitäten oder Daten repräsentieren. Jede Komponente kann unabhängig von anderen Komponenten entwickelt, getestet und wiederverwendet werden.
+2. **Components:**
+   - Components are standalone modules that represent specific functionalities or data. Each component can be developed, tested, and reused independently of other components.
 
-3. **Systeme:**
-   - Systeme sind Verhaltensmodule, die auf Entitäten mit bestimmten Komponenten wirken. Sie steuern die Aktualisierung und Interaktionen von Entitäten im Spiel.
+3. **Systems:**
+   - Systems are behavioral modules that operate on entities with specific components. They control the update and interactions of entities in the game.
 
-### Strukturierung von Entitäten, Komponenten und Systemen
+### Structuring of Entities, Components, and Systems
 
-- **Entitäten:**
-  - Jede Entität, wie der Spieler, ein Raumschiff oder ein Shop, hat ein eigenes Skript, das die spezifische Logik und Interaktionen für diese Entität enthält.
+- **Entities:**
+  - Each entity, such as the player, a spaceship, or a shop, has its own script containing the specific logic and interactions for that entity.
 
-- **Komponenten:**
-  - Komponenten sind in einzelnen Skripten organisiert, um ihre Unabhängigkeit zu gewährleisten. Zum Beispiel hat die `PlayerInput`-Komponente ein eigenes Skript, das sich ausschließlich auf die Verarbeitung von Benutzereingaben konzentriert.
+- **Components:**
+  - Components are organized in individual scripts to ensure their independence. For example, the `PlayerInput` component has its own script that focuses exclusively on processing user input.
 
-- **Systeme:**
-  - Systeme sind als separate Skripte oder Klassen implementiert. Jedes System agiert auf Entitäten mit bestimmten Komponenten. Zum Beispiel steuert das `PlayerMovementSystem` die Bewegung von Entitäten, die die `PlayerInput`- und `CharacterController`-Komponenten haben.
+- **Systems:**
+  - Systems are implemented as separate scripts or classes. Each system acts on entities with specific components. For example, the `PlayerMovementSystem` controls the movement of entities that have the `PlayerInput` and `CharacterController` components.
 
-### Vorteile der ECS-Architektur
+### Advantages of ECS Architecture
 
-- **Flexibilität:**
-  - Entitäten können dynamisch mit verschiedenen Komponenten zusammengestellt werden, was die Flexibilität bei der Erstellung neuer Objekte im Spiel erhöht.
+- **Flexibility:**
+  - Entities can be dynamically assembled with different components, increasing flexibility in creating new objects in the game.
 
-- **Wiederverwendbarkeit:**
-  - Komponenten können leicht in verschiedenen Entitäten wiederverwendet werden, was die Entwicklung und Wartung vereinfacht.
+- **Reusability:**
+  - Components can easily be reused in different entities, simplifying development and maintenance.
 
-- **Klare Trennung von Verantwortlichkeiten:**
-  - Durch die klare Strukturierung von Entitäten, Komponenten und Systemen ist es einfach, Verantwortlichkeiten zu identifizieren und Änderungen vorzunehmen.
+- **Clear Separation of Responsibilities:**
+  - The clear structure of entities, components, and systems makes it easy to identify responsibilities and make changes.
 
-Die ECS-Architektur ermöglicht eine effiziente und skalierbare Entwicklung im Kontext der Spielentwicklung in Godot.
+The ECS architecture enables efficient and scalable development in the context of game development in Godot.
 
-
-
-## Build- und Deployment-Prozesse
+## Build and Deployment Processes
    - *Continuous Integration (CI):*
-      - In unserer CI-Pipeline setzen wir auf GitHub Actions. Bei jedem Pull Request wird automatisch eine CI-Pipeline ausgelöst.
-    Die CI-Pipeline umfasst Schritte zur Code-Kompilierung.
+      - In our CI pipeline, we rely on GitHub Actions. A CI pipeline is automatically triggered with each pull request.
+    The CI pipeline includes steps for code compilation.
 
    - *Continuous Deployment (CD):*
-      - Der CD-Prozess wird nach erfolgreichem Abschluss der CI-Pipeline ausgelöst.
-    Das CD-System erstellt automatisch .apk-Dateien für Android und das iOS-Äquivalent.
-    Für die Bereitstellung auf iOS sind spezifische Schritte erforderlich, einschließlich des Signierens der App für die Veröffentlichung.
-    Die generierten Artefakte werden in einem bestimmten Verzeichnis abgelegt, das für Entwickler zugänglich ist.
+      - The CD process is triggered upon successful completion of the CI pipeline.
+    The CD system automatically builds .apk files for Android and the iOS equivalent.
+    Specific steps are required for deploying on iOS, including signing the app for release.
+    The generated artifacts are placed in a designated directory accessible to developers.
 
-## Sicherheitsaspekte
-   - *Zugriffskontrolle und Datensicherheit:*
-     - Da die App lokal arbeitet und keine dauerhafte Internetverbindung erfordert, liegt die Zugriffskontrolle und Datensicherheit hauptsächlich in der Verantwortung des Endnutzers und des Geräts.
-     - Es ist wichtig, sicherzustellen, dass die lokal gespeicherten Daten, insbesondere sensible Benutzerinformationen, angemessen verschlüsselt sind, um unberechtigten Zugriff zu verhindern.
+## Security Aspects
+   - *Access Control and Data Security:*
+     - As the app operates locally and does not require a persistent internet connection, access control and data security primarily lie in the hands of the end user and the device.
+     - It's crucial to ensure that locally stored data, especially sensitive user information, is appropriately encrypted to prevent unauthorized access.
 
-   - *Berechtigungen und App-Sandboxing:*
-     - Auf mobilen Betriebssystemen wie iOS und Android ist die App üblicherweise in einer Sandbox-Umgebung eingeschränkt, wodurch der Zugriff auf bestimmte Ressourcen und Funktionen des Geräts begrenzt wird.
-     - Stelle sicher, dass die App nur die notwendigen Berechtigungen anfordert und verwendet, um die Privatsphäre der Benutzer zu respektieren.
+   - *Permissions and App Sandboxing:*
+     - On mobile operating systems like iOS and Android, the app is typically confined to a sandbox environment, limiting access to specific device resources and functions.
+     - Ensure that the app only requests and uses necessary permissions to respect user privacy.
 
-   - *Benutzerdatenschutz:*
-     - Die App erhebt und speichert keinerlei personenbezogene Daten.
-     - Da die App lokal arbeitet, werden zudem keine Informationen an externe Server übertragen.
+   - *User Data Privacy:*
+     - The app does not collect or store any personally identifiable information.
+     - Since the app operates locally, no information is transmitted to external servers.
 
-   - *Bekannte Sicherheitsprobleme:*
-     - Aktuell sind keine bekannten Sicherheitsprobleme vorhanden. Beachte jedoch, dass die lokale Sicherheit direkt von den Sicherheitsfunktionen des Betriebssystems und den Berechtigungen abhängt.
+   - *Known Security Issues:*
+     - Currently, there are no known security issues. However, note that local security depends directly on the security features of the operating system and permissions. 
 
-## Externe APIs oder Dienste
-   - Wir haben keine externen APIs oder Dienste verwendet.
+## External APIs or Services
+   - We have not used any external APIs or services.
