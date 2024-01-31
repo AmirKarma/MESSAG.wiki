@@ -8,7 +8,7 @@
 ## Data Management
    - *Local Storage:* The app stores data in the default app directory on iOS and Android.
 
-     - *iOS:*/var/mobile/Containers/Data/Application/MESSAG/Documents
+     - *iOS:* /var/mobile/Containers/Data/Application/MESSAG/Documents
      - *Android:* /data/data/MESSAG
 
 ## Architecture and Design Decisions
