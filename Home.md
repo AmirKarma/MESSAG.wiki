@@ -14,6 +14,6 @@ On this GitHub wiki page, you'll find comprehensive information about MESSAG. Ch
 
 ## Contribute
 
-We invite developers and gaming enthusiasts to contribute to MESSAG. Explore our development resources, participate in discussions, and help us push the boundaries of the gaming universe. Together, we'll create a unique lunar experience!
+We invite developers and gaming enthusiasts to [contribute](https://github.com/AmirKarma/MESSAG/wiki/Contribution-Guide) to MESSAG. Explore our development resources, participate in discussions, and help us push the boundaries of the gaming universe. Together, we'll create a unique lunar experience!
 
 Are you ready to take on the challenge and experience the adventure on the moon? Dive in and explore the world of MESSAG!
