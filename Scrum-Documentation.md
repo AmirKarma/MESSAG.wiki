@@ -4,7 +4,10 @@
 **Estimated time:** 8w 3d 2h
 **Time spent:** 9w 3d 20m
 **Underestimation of time:** 4d 6h 20m
-**Time report:** [Sprint 1](https://youtrack.mni.thm.de/reports/time/136-130)
+**Reports:** [Time](https://youtrack.mni.thm.de/reports/time/136-130) [Burndown chart](https://youtrack.mni.thm.de/reports/burndown/157-88)
+>
+![sprint1](https://github.com/AmirKarma/MESSAG/assets/46443039/859835b0-36db-4ed2-b8c8-ec4dea34376f)
+
 
 ## User-Stories
 
@@ -91,7 +94,9 @@
 **Estimated time:** 9w 3d 4h
 **Time spent:** 10w 1d 3h 50m
 **Underestimation of time:** 2d 7h 50m
-**Time report:** [Sprint 2](https://youtrack.mni.thm.de/reports/time/136-164)
+**Reports:** [Time](https://youtrack.mni.thm.de/reports/time/136-164) [Burndown chart](https://youtrack.mni.thm.de/reports/burndown/157-89)
+>
+![sprint2](https://github.com/AmirKarma/MESSAG/assets/46443039/d5d5d6b8-4994-48e9-902b-f170abb2af15)
 
 ## User Stories
 
@@ -257,7 +262,9 @@
 **Estimated time:** 8w 3d 7h
 **Time spent:** 9w 6h 20m
 **Underestimation of time:** 1d 7h 20m
-**Time report:** [Sprint 3](https://youtrack.mni.thm.de/reports/time/136-170)
+**Reports:** [Time](https://youtrack.mni.thm.de/reports/time/136-170) [Burndown chart](https://youtrack.mni.thm.de/reports/burndown/157-90)
+>
+![sprint3](https://github.com/AmirKarma/MESSAG/assets/46443039/a9a6bd45-e381-48b4-ba15-10ebbdbc2409)
 
 ## User Stories
 
@@ -432,7 +439,9 @@
 **Estimated time:** 9w 1d 2h 30m
 **Time spent:** 9w 2d 4h 15m
 **Underestimation of time:** 1d 1h 45m
-**Time report:** [Sprint 4](https://youtrack.mni.thm.de/reports/time/136-183)
+**Reports:** [Time](https://youtrack.mni.thm.de/reports/time/136-183) [Burndown chart](https://youtrack.mni.thm.de/reports/burndown/157-91)
+>
+![sprint4](https://github.com/AmirKarma/MESSAG/assets/46443039/8f89a577-39f7-48ad-99db-9da964445c3a)
 
 ## User Stories
 
@@ -613,7 +622,9 @@
 **Estimated time:** 10w 3d 6h 30m
 **Time spent:** 11w 2d 3h 25m
 **Underestimation of time:** 4d 2h 10m
-**Time report:** [Sprint 5](https://youtrack.mni.thm.de/reports/time/136-190)
+**Reports:** [Time](https://youtrack.mni.thm.de/reports/time/136-190) [Burndown chart](https://youtrack.mni.thm.de/reports/burndown/157-92)
+>
+![sprint5](https://github.com/AmirKarma/MESSAG/assets/46443039/473a5d5b-9fb7-4dde-a82a-c5e7f6bfa2dc)
 
 ## User Stories
 
@@ -875,3 +886,9 @@
 * Python Script for DataType
 	* Develop a Python script for data type validation, enhancing data integrity and preventing potential runtime errors through comprehensive checking of data types within the codebase.
 ***
+## Conclusion
+>
+**Period:** 27.10.23 - 18.01.24
+**Reports:** [Time](https://youtrack.mni.thm.de/reports/time/136-236) [Burndown chart](https://youtrack.mni.thm.de/reports/burndown/157-83) [Working hours](https://youtrack.mni.thm.de/reports/timeSheet/138-82) [Time estimation](https://youtrack.mni.thm.de/reports/estimation/169-38)
+>
+![wholesprint](https://github.com/AmirKarma/MESSAG/assets/46443039/2a33132c-4e87-42e9-afd1-ef4197f93dbd)
