@@ -181,3 +181,21 @@ When reviewing pull requests the following criteria should be checked.
   - Check that tests make sense
   - Enough test coverage was provided
   - Most important cases are covered
+
+# User Story Estimation
+## Defintion
+The basis for a user story estimate is a story that requires a PT (Poker Time) for the complete implementation. This story is given an SP (Story Point). Subsequent user stories are set in relation to this.
+
+## Estimation
+The following topics must be considered for Story Points estimation:
+1) Volume & Knowledge
+   - Number of areas to be adapted (code areas)
+   - New feature or already existing in similar form
+   - PR Review
+   - Refactoring
+2) Complexity
+3) Uncertainty
+4) Learnings from the last estimates
+
+
+Subsequently, a fixed percentage is added to the SP estimate for tests.
