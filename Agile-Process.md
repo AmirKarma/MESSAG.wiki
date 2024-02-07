@@ -176,7 +176,7 @@ When reviewing pull requests the following criteria should be checked.
   - Check if the code does actually fix what linked tasks describe
 - If Migration included
   - Check if CD build throws no errors
-- Check general [code guidelines]() were complied
+- Check general [code guidelines](https://github.com/AmirKarma/MESSAG/wiki/Code-Guidelines) were complied
 - If Tests were written
   - Check that tests make sense
   - Enough test coverage was provided
