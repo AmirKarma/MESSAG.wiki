@@ -156,7 +156,7 @@ An item is done if the following criteria are met:
 - Migration scripts are up to date and tested
 - Acceptance Criteria of the Backlog Items are met
 - Changes are merged back to master or respective release branch
-- The code is reviewed / PR review and accepted by at least 1 developer as described in [this guide]()
+- The code is reviewed / PR review and accepted by at least 1 developer
 - While testing a Developer should try to find exploits in the Feature. The Developer should try to break the application or find security vulnerabilities in a manner a malicous user is capable.
 - Item is tested against acceptance criteria by the Product Owner. Test and test results are noted
 - The Story has no critical bugs
