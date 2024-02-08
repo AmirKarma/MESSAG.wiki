@@ -23,13 +23,35 @@
 
 ## Is there version and release management?
 
-- The base version is 1.0.
-- Increment version numbers by 0.1 or 0.0.1 for relevant updates, e.g., from 1.0 to 1.1 or 1.0.1.
-- Releases are created at appropriate times.
+Our project follows a clear process for managing releases and version numbers. This guide explains how to integrate new features and create releases.
+
+#### 1. Feature Development
+
+- Develop new features in separate branches. Each branch should focus on a single feature or specific task.
+- Avoid working directly in the main branch. Instead, create a feature branch, e.g., `feature/new-feature`.
+
+#### 2. Integration of Features
+
+- Once a feature is completed and adequately tested, merge the feature branch into the main branch.
+- Ensure that the main branch remains stable and error-free.
+
+#### 3. Creating a Pull Request for the Release
+
+- Create a pull request to merge the main branch with the releases branch.
+- Describe the changes included and add appropriate tags to identify the release.
+
+#### 4. Automation of Release Creation
+
+- Our CI/CD pipeline automates release and version management.
+- After merging the main branch with the releases branch, the pipeline performs the following steps:
+  - Incrementing the version number according to Semantic Versioning.
+  - Creating the release package, including artifacts such as Android, iOS, and Windows exports.
+  - Uploading the package to the appropriate hosting service (e.g., GitHub Releases).
 
 ## Are there code analysis tools or a CI Pipeline?
 
 - A pipeline automatically checks the code.
 - After each Pull Request, an executable application (APK for Android or the equivalent for iOS and Windows) is automatically built and made available.
+- After merge with releases branch, our CI/CD pipeline automates release and version management and publishes the executable applications.
 
 Please note: Include license information, adhere to coding standards, and encourage respectful communication in issues and Pull Requests. Thank you for your contribution!
